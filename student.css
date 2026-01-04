@@ -1,0 +1,22 @@
+table,th,td{
+    border: 2px solid black;
+    width: 500px;
+    border-collapse: collapse;
+    
+    align-items: center;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: black 2px;
+    justify-content: center;
+    height: 80px;
+    background-color: beige;
+}
+#container{
+ 
+    border: black 2px;
+    background-color: beige;
+    
+}

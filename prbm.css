@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: black;
+    margin: auto;
+    padding: 20px;
+    flex-direction: column;
+}
+
+
+form{
+    margin: 50px;
+    padding: 50px;
+    border: black;
+     background-color: beige;
+      display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+drop-down{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    border: black;
+    margin: auto;
+    padding: 20px;
+
+}
+.container{
+    background-color: bisque;
+    
+}

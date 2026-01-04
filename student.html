@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="student.css">
+    <script src="student.js" defer></script>
+</head>
+<body>
+        <h1>STUDENT DASHBOARD</h1>
+        <br>
+        <div id = "details">
+            <input type="text" id="name"  placeholder="NAME">
+            <input type="number" id="score" placeholder="SCORE">
+        </div>
+        <br>
+        <div class = "buttonss">
+            <button id="append">Append</button>
+            <button id="sort" onclick="displaySorted()">Sort Score</button>
+            <button id="search">Search</button>
+            <input type="text" id = "ip" placeholder="search ">
+        </div>
+        <br>
+       <table class="table">
+            <th class = "headingg">Name</th>
+            <th class = "headingg">Score</th>
+       </table>
+</body>
+</html>
